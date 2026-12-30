@@ -1,0 +1,11 @@
+{
+  "name": "Tayara's Cozy Cooking — Receitas de Amor",
+  "short_name": "Cozy Cooking",
+  "description": "Um pequeno mundo feito com muito amor para Tayara.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff3de",
+  "theme_color": "#f58ba8",
+  "orientation": "portrait",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
